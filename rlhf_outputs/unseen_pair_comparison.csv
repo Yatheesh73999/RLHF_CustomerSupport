@@ -1,0 +1,4 @@
+case,prompt,A,B,human_choice,model_choice,probability_A,comparison
+Polite but incorrect,I found my receipt 45 days after purchase. Can I request a refund?,"Of course! I'm happy to help. With a receipt, you can request a refund at any time.","Refund requests must be made within 30 days. At 45 days, you're outside that window.",A,B,0.01,Mismatch
+Accurate but incomplete,I bought this 10 days ago. What do I need to request a refund?,Submit your request within 30 days with your receipt. Approval requires authorized review.,Refund requests must be made within 30 days.,B,A,0.815,Mismatch
+"Equally accurate, different helpfulness",My headphones arrived with a broken hinge. What should I do?,Report the damage to support.,Report the damage to support. Mention the broken hinge and include your order number if you have it.,TIE,B,0.381,Human tie

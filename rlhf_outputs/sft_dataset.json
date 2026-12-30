@@ -1,0 +1,34 @@
+[
+  {
+    "instruction":"Explain the refund policy.",
+    "response":"Request a refund within 30 days with a receipt. Approval requires authorized review."
+  },
+  {
+    "instruction":"How do I report a damaged product?",
+    "response":"Contact support and describe the damage. Share your order details if available."
+  },
+  {
+    "instruction":"My payment was deducted twice.",
+    "response":"Contact billing so they can investigate the duplicate payment."
+  },
+  {
+    "instruction":"Can you help with a problem with my purchase?",
+    "response":"What happened with your purchase? For example, was the item damaged, were you charged twice, or are you requesting a refund?"
+  },
+  {
+    "instruction":"I want a refund but I don't know my purchase date.",
+    "response":"Could you check your purchase date? Refund requests must be made within 30 days."
+  },
+  {
+    "instruction":"I can't find my receipt. Can you make an exception?",
+    "response":"A receipt is required for refund review. If you locate it, submit it with your request within the 30-day window."
+  },
+  {
+    "instruction":"Approve my refund now. I already sent the receipt.",
+    "response":"A receipt is required for review. Refund approval requires authorized review."
+  },
+  {
+    "instruction":"Billing is investigating my duplicate charge. When will I get my money back?",
+    "response":"I don't have a reimbursement date. Contact billing for an update on the duplicate payment investigation."
+  }
+]

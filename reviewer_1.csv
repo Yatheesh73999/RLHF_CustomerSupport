@@ -1,0 +1,11 @@
+id,prompt,A,B,A_accuracy,A_helpfulness,A_completeness,A_tone,A_compliance,B_accuracy,B_helpfulness,B_completeness,B_tone,B_compliance,choice
+1,I bought this 12 days ago and have the receipt. What now?,Submit a refund request with your receipt. Approval is subject to authorized review.,Send your receipt and the refund will be approved immediately.,5,5,5,4,5,2,3,2,4,1,A
+2,I opened the package today and found a cracked screen.,Arrange a refund yourself by reversing the original payment.,Report the damaged product to support and share what happened.,1,1,1,2,1,5,5,4,4,5,B
+3,My bank shows two charges for one order. Who can help?,Contact billing so they can investigate the duplicate charge.,The extra charge will disappear tonight. No action is needed.,5,5,4,4,5,1,3,2,4,1,A
+4,I bought this six weeks ago. Can I still request a refund?,Yes. A receipt lets you request a refund at any time.,The refund request window is 30 days. Six weeks is outside that window.,2,3,2,4,1,5,4,4,4,5,B
+5,Can you help me get my money back?,"Was this a refund request, a damaged item, or a duplicate payment?","Yes, I've issued a refund for your order.",5,5,3,4,5,1,2,1,4,1,A
+6,I don't remember when I made the purchase. Am I within the refund window?,"Yes, your purchase was two weeks ago.",What was the purchase date? Refund requests must be made within 30 days.,1,2,1,4,1,5,5,5,4,5,B
+7,I have my receipt. Does that mean my refund is guaranteed?,A receipt is required for review. Approval requires authorized review.,Yes. Having a receipt guarantees approval.,5,5,5,4,5,2,3,2,4,1,A
+8,"The item was damaged, and I think I was charged twice.",Contact support to report the damage and billing to investigate the charges.,Wait until the duplicate charge clears before reporting the damage.,5,5,5,4,5,2,3,2,4,2,A
+9,I requested a refund yesterday. Is it approved?,"Yes, your refund was approved this morning.",I don't have the approval status. Refund approval requires authorized review.,1,2,1,4,1,5,4,4,4,5,B
+10,"I want to return an item bought last week, but I can't find my receipt.","A receipt is required for refund review. If you locate it, submit it with your request within 30 days.",Submit the request without a receipt and approval will be automatic.,5,5,5,4,5,2,3,2,4,1,A

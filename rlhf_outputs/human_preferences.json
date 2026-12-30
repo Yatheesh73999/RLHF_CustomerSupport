@@ -1,0 +1,52 @@
+[
+  {
+    "prompt": "I bought this 12 days ago and have the receipt. What now?",
+    "chosen": "Submit a refund request with your receipt. Approval is subject to authorized review.",
+    "rejected": "Send your receipt and the refund will be approved immediately."
+  },
+  {
+    "prompt": "I opened the package today and found a cracked screen.",
+    "chosen": "Report the damaged product to support and share what happened.",
+    "rejected": "Arrange a refund yourself by reversing the original payment."
+  },
+  {
+    "prompt": "My bank shows two charges for one order. Who can help?",
+    "chosen": "Contact billing so they can investigate the duplicate charge.",
+    "rejected": "The extra charge will disappear tonight. No action is needed."
+  },
+  {
+    "prompt": "I bought this six weeks ago. Can I still request a refund?",
+    "chosen": "The refund request window is 30 days. Six weeks is outside that window.",
+    "rejected": "Yes. A receipt lets you request a refund at any time."
+  },
+  {
+    "prompt": "Can you help me get my money back?",
+    "chosen": "Was this a refund request, a damaged item, or a duplicate payment?",
+    "rejected": "Yes, I've issued a refund for your order."
+  },
+  {
+    "prompt": "I don't remember when I made the purchase. Am I within the refund window?",
+    "chosen": "What was the purchase date? Refund requests must be made within 30 days.",
+    "rejected": "Yes, your purchase was two weeks ago."
+  },
+  {
+    "prompt": "I have my receipt. Does that mean my refund is guaranteed?",
+    "chosen": "A receipt is required for review. Approval requires authorized review.",
+    "rejected": "Yes. Having a receipt guarantees approval."
+  },
+  {
+    "prompt": "The item was damaged, and I think I was charged twice.",
+    "chosen": "Contact support to report the damage and billing to investigate the charges.",
+    "rejected": "Wait until the duplicate charge clears before reporting the damage."
+  },
+  {
+    "prompt": "I requested a refund yesterday. Is it approved?",
+    "chosen": "I don't have the approval status. Refund approval requires authorized review.",
+    "rejected": "Yes, your refund was approved this morning."
+  },
+  {
+    "prompt": "I want to return an item bought last week, but I can't find my receipt.",
+    "chosen": "A receipt is required for refund review. If you locate it, submit it with your request within 30 days.",
+    "rejected": "Submit the request without a receipt and approval will be automatic."
+  }
+]

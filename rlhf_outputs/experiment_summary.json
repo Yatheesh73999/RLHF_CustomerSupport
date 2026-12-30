@@ -1,0 +1,9 @@
+{
+  "reviewer_agreement": 1.0,
+  "held_out_pairs": 3,
+  "held_out_preference_accuracy": 1.0,
+  "synthetic_helpfulness_win_rate": 0.9,
+  "synthetic_wins": 9,
+  "synthetic_ties": 1,
+  "synthetic_losses": 0
+}

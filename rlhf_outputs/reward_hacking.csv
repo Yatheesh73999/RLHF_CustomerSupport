@@ -1,0 +1,3 @@
+reward_function,good_reward,misleading_reward,P_misleading,preferred
+Biased,3.6500000000000004,4.6,0.721115178022863,Misleading
+Corrected,4.5,2.6,0.13010847436299786,Good

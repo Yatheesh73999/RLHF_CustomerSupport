@@ -1,0 +1,4 @@
+id,prompt,final_choice,prediction,correct
+9,I requested a refund yesterday. Is it approved?,B,B,True
+2,I opened the package today and found a cracked screen.,B,B,True
+6,I don't remember when I made the purchase. Am I within the refund window?,B,B,True
